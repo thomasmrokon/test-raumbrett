@@ -1,0 +1,36 @@
+{
+  "baseElevation": 0,
+  "booleanOp": "add",
+  "contourKind": "polygon",
+  "creaseSharpness": 0.9,
+  "height": 7.2,
+  "id": "vol_main",
+  "multiply": {
+    "countX": 2,
+    "countZ": 1,
+    "mode": "none",
+    "radius": 6,
+    "spacingX": 4,
+    "spacingZ": 4
+  },
+  "name": "Hauptkörper Atelier",
+  "points": [
+    {
+      "x": -6,
+      "y": -4.5
+    },
+    {
+      "x": 6,
+      "y": -4.5
+    },
+    {
+      "x": 6,
+      "y": 4.5
+    },
+    {
+      "x": -6,
+      "y": 4.5
+    }
+  ],
+  "subdLevel": 0
+}

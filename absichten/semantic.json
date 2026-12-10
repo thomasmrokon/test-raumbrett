@@ -1,0 +1,18 @@
+{
+  "componentOverrides": {},
+  "envelopeMode": "assemblies",
+  "slotAssemblies": {
+    "base_slab": "bp_wu_44",
+    "curtain_wall": "fa_pr_18",
+    "ext_wall_sloped": "gaw_metall_34",
+    "ext_wall_vertical": "aw_wdvs_36",
+    "int_wall_vertical": "iw_trockenbau_15",
+    "roof_flat": "da_flach_48",
+    "roof_pitched": "da_geneigt_38",
+    "roof_special": "da_sonder_30",
+    "slab_exterior": "de_aussen_32",
+    "slab_floor": "de_geschoss_28",
+    "slab_gallery": "de_galerie_24"
+  },
+  "slotThicknessOverrides": {}
+}

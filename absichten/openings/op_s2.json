@@ -1,0 +1,16 @@
+{
+  "autoSyncThickness": true,
+  "facade": "south",
+  "height": 2.8,
+  "hostComponentId": "sem_env_wall_south",
+  "hostLevelId": "lvl_eg",
+  "id": "op_s2",
+  "kind": "glass_facade",
+  "recessDepth": 0.36,
+  "shape": "rect",
+  "sillOffsetFromLevel": 0,
+  "status": "approved",
+  "u": 2.2,
+  "v": 0,
+  "width": 2.6
+}

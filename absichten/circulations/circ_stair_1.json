@@ -1,0 +1,24 @@
+{
+  "autoAdaptToLevels": true,
+  "dinCompliant": false,
+  "dinNotes": [
+    "Zwischenpodest automatisch eingeplant (> 18 Stg nach DIN 18065).",
+    "DIN 18065 Tab. 1: Auftritt a = 20.6 cm zu knapp (Treppenraum zu kurz).",
+    "DIN 18065 § 4.2: Schrittmaß 2s+a = 56.4 cm weicht vom DIN-Ideal (59–65 cm) ab."
+  ],
+  "fromLevelId": "lvl_eg",
+  "id": "circ_stair_1",
+  "kind": "stair",
+  "landingCount": 1,
+  "layout": "straight",
+  "length": 4.6,
+  "riserHeight": 0.179,
+  "rotation": 0,
+  "stepCount": 19,
+  "stepRuleValue": 0.564,
+  "toLevelId": "lvl_og1",
+  "treadDepth": 0.206,
+  "width": 1.4,
+  "x": -3.2,
+  "z": 1.8
+}

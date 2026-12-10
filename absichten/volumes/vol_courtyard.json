@@ -1,0 +1,40 @@
+{
+  "baseElevation": 3.4,
+  "booleanOp": "subtract",
+  "contourKind": "nurbs",
+  "creaseSharpness": 0.85,
+  "height": 4.2,
+  "id": "vol_courtyard",
+  "multiply": {
+    "countX": 2,
+    "countZ": 1,
+    "mode": "none",
+    "radius": 6,
+    "spacingX": 4,
+    "spacingZ": 4
+  },
+  "name": "Innenhof-Einschnitt",
+  "points": [
+    {
+      "w": 1,
+      "x": 1.5,
+      "y": -2
+    },
+    {
+      "w": 1,
+      "x": 4.8,
+      "y": -1.8
+    },
+    {
+      "w": 1,
+      "x": 4.8,
+      "y": 1.6
+    },
+    {
+      "w": 1,
+      "x": 1.8,
+      "y": 1.8
+    }
+  ],
+  "subdLevel": 0
+}
