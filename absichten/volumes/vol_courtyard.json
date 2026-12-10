@@ -3,7 +3,7 @@
   "booleanOp": "subtract",
   "contourKind": "nurbs",
   "creaseSharpness": 0.85,
-  "height": 4.385,
+  "height": 4.796,
   "id": "vol_courtyard",
   "multiply": {
     "countX": 2,
