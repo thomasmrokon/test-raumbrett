@@ -3,7 +3,7 @@
   "booleanOp": "add",
   "contourKind": "polygon",
   "creaseSharpness": 0.9,
-  "height": 7.2,
+  "height": 6.997,
   "id": "vol_main",
   "multiply": {
     "countX": 2,
